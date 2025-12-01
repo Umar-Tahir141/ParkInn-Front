@@ -1,0 +1,9 @@
+{
+  "name": "Parkinn",
+  "short_name": "Parkinn",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": []
+}
